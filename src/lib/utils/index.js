@@ -134,3 +134,22 @@ export const formatArray = (array) => {
   let arrayFormatted = array.join(', ')
   return arrayFormatted
 }
+
+/* used for scratchy puzzle */
+export const SCRATCHY_PASSWORD_SEGMENTS = [ "5", "agir", "2", "113", "5", "châtelains", "4", "lampadophore", "77", "1930"]
+
+export const UNLOCK_KEY = 'scratchy-calendar-unlocked'
+
+export function isUnlocked() {
+  if (typeof window === 'undefined') return false
+  return localStorage.getItem(UNLOCK_KEY) === '1'
+}
+
+export function unlock() {
+  localStorage.setItem(UNLOCK_KEY, '1')
+}
+
+export function lock() {
+  localStorage.removeItem(UNLOCK_KEY)
+}
+

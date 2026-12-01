@@ -1,0 +1,30 @@
+import type { Component } from 'svelte'
+
+export interface Door {
+  slug: string  // becomes the link /secrets/{slug}
+  title: string // shown on the door page
+  component: Component // the mdsvex-compiled markdown
+}
+
+const files = import.meta.glob('../doors/day-*.md', {
+    import: 'default',
+    eager: true,
+}) as Record<string, Component>
+
+// slug + title live in the array, day N matches day-N.md (index 0 = day 1).
+const META: { slug: string; title: string }[] = [
+  { slug: 'scratchy-making-of', title: 'Scratchy' },
+  { slug: 'lorelei-draft', title: 'Lorelei' },
+  // ...25 entries
+]
+
+export const Doors: Door[] = META.map((meta, i) => {
+  const day = String(i + 1).padStart(2, '0')
+  const component = files[`../doors/day-${day}.md`]
+  if (!component) throw new Error(`Missing markdown file: day-${day}.md`)
+  return { ...meta, component }
+})
+
+export function doorBySlug(slug: string): Door | undefined {
+  return Doors.find((d) => d.slug === slug)
+}
