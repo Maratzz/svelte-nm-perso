@@ -15,6 +15,8 @@ const files = import.meta.glob('../doors/day-*.md', {
 const META: { slug: string; title: string }[] = [
   { slug: 'scratchy-making-of', title: 'Scratchy' },
   { slug: 'lorelei-draft', title: 'Lorelei' },
+  { slug: 'dr-terry-cavanagh', title: 'Le docteur Cavanagh' },
+  { slug: 'scratchy-making-of-2', title: 'Scratchest'}
   // ...25 entries
 ]
 

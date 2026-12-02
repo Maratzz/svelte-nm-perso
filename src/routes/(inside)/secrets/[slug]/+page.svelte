@@ -1,4 +1,7 @@
 <script>
+  import { goto } from "$app/navigation"
+  import { isUnlocked } from "$lib/utils/index.js"
+
   let { data } = $props()
 
   // Same lock as the calendar, so the secret pages can't be shared as URLs.
