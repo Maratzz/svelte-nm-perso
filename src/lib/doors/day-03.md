@@ -1,0 +1,33 @@
+## Super Hexagon
+
+*chaque année le 6 juin je rejoue à Super Hexagon*  
+
+j'essaie de faire une minute sur SH6, le dernier niveau du jeu  
+je le fais le 6 juin, parce que ça fait la date du 06/06  
+avec d'autres personnes on appelle ça pour rigoler *la visite médicale chez le docteur Cavanagh*  
+
+parce que Terry Cavanagh est un docteur, en tout cas c'est quelqu'un qui soigne, et qui soigne depuis plus d'une décennie maintenant. Quand je l'ai rencontré pour la première fois, ce devait être vers 2010, je parcourais les jeux flash sur une plateforme depuis disparue, et une image a attiré mon attention. C'était l'écran de démarrage de *Don't Look Back*, un jeu qu'on qualifiait d'*artsy* à l'époque. C'est-à-dire quelque chose que je n'avais jamais vu ou lu auparavant vis-à-vis d'aucun autre jeu.
+
+*chaque année le 6 juin je revis Super Hexagon*
+
+Non les jeux, je les avais vu être qualifiés de légendaire, d'essentiel, d'incontournable, de 95%, de 9/10, dans des magazines papiers, entre deux publicités pour une Playstation 1 à 2099 francs ou *Ocarina of Time* à 499 francs. Ils étaient qualifiés de tuerie, de défouloir jouissif ou de nouvelle référence dans leur domaine. Mais *artsy*, ça non, jamais. Pas même *artistique*, en français. Et puis sur les sites où on jouait aux jeux flash, ils n'avaient pour la plupart aucune qualification. On essayait de faire glisser des pingouins très loin sur la banquise, en les faisant rebondir avec des objets tous plus absurdes les uns que les autres; on comptait des moutons, on pêchait, on faisait s'affronter des gangs de rue, on éclatait des ballons avec des singes, mais on ne jouait pas à des jeux *artsy*, non.
+
+Et puis *Don't Look Back* me regarde, avec cet écran de démarrage. Un personnage se tient debout, couleur chair, devant une tombe. Une palette de quatre couleurs, rouge incarnadin, rouge sang, rouge cardinal, rouge sang de boeuf. Une palette déjà orientée, une palette avec une intention *artsy*, accompagnée uniquement du son de la pluie. Des pixels agglomérés dans un nuancier sanguinolent, des tirets blancs qui tombent et zèbrent l'écran, et *Don't Look Back* qui me saisit au corps, tout de suite.
+
+*chaque année le 6 juin je regarde en arrière à travers Super Hexagon*
+
+Le jeu se finit en moins de dix minutes, mais il me laisse une sensation d'avoir fait quelque chose de nouveau. A la fois dans l'écosystème des jeux flash, mais dans les jeux vidéo tout court. Il y a quelque chose là. *Artsy*, je ne sais pas, je ne savais pas à l'époque, mais il y a quelque chose. Un jeu qui reprend le mythe d'Orphée et l'adapte dans la grammaire vidéoludique, en prenant à rebours la convention de toujours aller à droite dans un jeu de plateformes, jusqu'au moment où il nous demande de nous retourner, et de ne plus *jamais* aller ni même regarder à droite car c'est là qu'est Eurydice, est forcément quelque chose. Ce jour-là avec ce petit quelque chose, Terry Cavanagh devenait quelqu'un dont j'allais retenir le nom et suivre la ludographie avec intếret.
+
+*chaque année le 6 juin je me souviens de Super Hexagon*
+
+et à travers cette session, je me souviens des sensations que m'a procuré *Super Hexagon*, et à travers lui toute la carrière de Terry, qui m'a vu grandir au fil des ans et qui m'a accompagné tout au long de mon lycée, puis de mon université. En bon docteur, il agrémentait les pages de mon carnet de santé vidéoludique, avec son écriture pixélisés et tremblante: *Don't Look Back*, *Judith*, *memrrtiks suashem*, *VVVVVV*. Lorsque parfois il avait besoin d'un avis extérieur, il faisait appel à un collègue, le chirurgien *increpare*. Cette année-là, c'était une douce maladie du nom de *Bababadalgharaghtakamminarronnkonnbronntonnerronntuonnthunntrovarrhouna*, qu'on appelait *Bababada[...]* pour faire court. Et puis *Super Hexagon*, que j'ai regardé le trailer avec des yeux effrayés la première fois sur Steam. Une nouvelle première fois, des années après *Don't Look Back*. Je n'avais jamais vu ça dans le jeu vidéo. Je n'avais jamais fait ça. L'idée de réussir à faire ça était inconcevable.
+
+*chaque année le 6 juin Super Hexagon se souvient de moi*
+
+Depuis quelques années, c'est une routine. Une visite médicale à travers le temps. Le jeu tourne et moi avec, et puis on se dit au revoir, à l'année prochaine. Ce n'est pas que je cherche à émuler les souvenirs passés, ou bien à refaire le jeu. En dehors du 6 juin, je ne le relance jamais. Non pas par principe non plus. C'est juste que Super Hexagon vit en permanence en moi depuis les premières fois. Ce qu'il m'a appris sur le jeu vidéo, ce qu'il m'a transmis comme sensation, comme adrénaline, comme réaffirmation de la pulsion de vie et de volonté, ça vit en moi. Lancer le programme le 6 juin, c'est un anniversaire, et comme tous les anniversaires il vient jalonner l'année, mais je l'habite au quotidien le reste du temps.
+
+*chaque année le 6 juin, je meurs et je recommence à nouveau*
+
+Il y a un moment, sans doute, où je ne serai plus capable de finir le niveau 6 de *Super Hexagon*. Si je parle du jeu avec autant de légèreté, c'est que j'ai depuis longtemps outrepassé tout le reste: sa difficulté, son inaccessibilité d'arcade épileptique, sa frustration inhérente au gameplay qui ne contient ni sauvegarde aux étapes ni mode d'entraînement ni d'options pour adoucir l'apprentissage. Quiconque qui n'est pas au courant de ce qu'est *Super Hexagon* nous regarderait le 6 juin faire ça avec les yeux écarquillés, comme je l'étais devant le trailer il y a des années. Mais tout de même, il y aura forcément un moment où il me faudra de plus en plus de temps pour finir le niveau, soit parce que les yeux ne suivent plus, soit parce que les doigts n'appuient plus suffisamment vite sur les touches, ou toute autre chose. Ou alors l'écosystème des plateformes aura changé et *Super Hexagon* ne sera plus disponible, à l'image des jeux flash qui ont disparu avec le temps.
+
+Je ne pense pas souvent au moment où je ne pourrai plus finir le niveau 6, mais j'y pense, parfois. Mais j'y pense comme je me dis que je pourrais ne plus fêter mon anniversaire. Est-ce que je cesserai de vivre pour autant ? Les intervalles bornent, mais les instants débordent. Les sensations restent, le souvenir aussi, et je continue de vivre pleinement. *Super Hexagon* de près ou de loin y contribue. *Don't Look Back* aussi, et *Bababada[...]*. Et *VVVVVV*, et les autres. C'est, je crois, tout ce que peut espérer tout bon docteur.
