@@ -38,7 +38,7 @@
 <div>
   <h1>Une porte qui nécessite une clé</h1>
 
-  <p>Cette clé possède 11 dents qui forment la ligne de crête permettant d'activer les goupilles du cylindre de la serrure. Chacune de ces 11 dents semble pouvoir se régler à différentes hauteurs, en fonction des réponses que vous insérez dessus. Comment cet objet fonctionne-t-il réellement, c'est une question pour plus tard, mais en attendant vous vous mettez à l'ouvrage et manipulez les dents sur la tige métallique afin de trouver la bonne combinaison...</p>
+  <p>Cette clé possède 10 dents qui forment la ligne de crête permettant d'activer les goupilles du cylindre de la serrure. Chacune de ces 11 dents semble pouvoir se régler à différentes hauteurs, en fonction des réponses que vous insérez dessus. Comment cet objet fonctionne-t-il réellement, c'est une question pour plus tard, mais en attendant vous vous mettez à l'ouvrage et manipulez les dents sur la tige métallique afin de trouver la bonne combinaison...</p>
 
   <p><b>Notes:</b></p>
   <p>S'il y a des mots, ils sont toujours en minuscules, et respectent les accents</p>

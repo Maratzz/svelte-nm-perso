@@ -17,7 +17,10 @@ const META: { slug: string; title: string }[] = [
   { slug: 'lorelei-draft', title: 'Lorelei' },
   { slug: 'dr-terry-cavanagh', title: 'Le docteur Cavanagh' },
   { slug: 'scratchy-making-of-2', title: 'Scratchest'},
-  { slug: '1000xresist', title: '1000xResist' }
+  { slug: '1000xresist', title: '1000xResist' },
+  { slug: 'immortality', title: 'Immortality' },
+  { slug: 'botw', title: 'Breath of the Wild'},
+  { slug: '100-mots-jeux', title: 'Quelques jeux en 100 mots'}
   // ...25 entries
 ]
 
