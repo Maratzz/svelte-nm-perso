@@ -1,18 +1,18 @@
 ## Notes sur Immortality  
 
-*la fiction du réel*  
+*la fiction du réel*
 
 (spoiler)
 
-en nous mettant dans la position du montage et du découpage, et en tournant autour de 3 films avec leurs scènes dans le désordre et les making-of et les scènes coupées, on pourrait croire qu'*Immortality* est un jeu sur le cinéma, et l'envers du décor. Et quelque part c'est complètement un jeu sur le cinéma et tous ses artifices, toute sa production. Mais j'y vois encore plus un jeu sur le théâtre  
+en nous mettant dans la position du montage et du découpage, et en tournant autour de 3 films avec leurs scènes dans le désordre et les making-of et les scènes coupées, on pourrait croire qu'*Immortality* est un jeu sur le cinéma, et l'envers du décor. Et quelque part c'est complètement un jeu sur le cinéma et tous ses artifices, toute sa production. Mais j'y vois encore plus un jeu sur le théâtre
 
-les répétitions des scènes sont comme des représentations où chacune est similaire, mais différente à la fois, dans le but de varier autour d'une idée précise. Nous serions comme un public du coup qui viendrait à chaque représentation pour pouvoir capter les micro-différences entre deux soirs, et comparer ça à une autre production de ces pièces.  
+les répétitions des scènes sont comme des représentations où chacune est similaire, mais différente à la fois, dans le but de varier autour d'une idée précise. Nous serions comme un public du coup qui viendrait à chaque représentation pour pouvoir capter les micro-différences entre deux soirs, et comparer ça à une autre production de ces pièces.
 
 Mais c'est aussi un jeu sur l'adaptation et la transmission des oeuvres culturelles à travers le temps. En mélangeant littérature gothique du 18ème siècle, cinéma des années 60 et des années 2000, et jeu vidéo des années 2020, *Immortality* fait dialoguer chaque medium, chaque texte entre eux et expose leur spécificité propre. A la littérature le pouvoir de traverser les âges sans crainte d'une obsolescence programmée ou d'une dépendance à une technologie trop complexe pour être reproduite indéfiniment; au théâtre le pouvoir de mettre en mouvance des corps et de prendre part à un partage collectif d'un espace et d'un temps consacré; au cinéma la puissance de l'image et de ce qu'elle peut véhiculer dans sa fabrication et sa diffusion à grande échelle; au jeu vidéo l'émancipation dans l'agentivité personnelle et la collaboration active dans l'émergence du propos artistique
 
 *le réel de la fiction*
 
-les deux êtres immortels qui naviguent au milieu de tout ça sont moins des personnages à part entière que des métaphores finalement, sur le pouvoir vampirique de l'art. Je rapproche ça modestement de ce que j'ai essayé de faire avec *scratchy* lorsque je parle de l'art comme d'un phénomène d'homéostasie qui consiste à se nourrir des idées d'autres personnes pour ne pas s'atrophier et faire pousser à notre tour en nous des graines que l'on plantera chez les autres.  
+les deux êtres immortels qui naviguent au milieu de tout ça sont moins des personnages à part entière que des métaphores finalement, sur le pouvoir vampirique de l'art. Je rapproche ça modestement de ce que j'ai essayé de faire avec *scratchy* lorsque je parle de l'art comme d'un phénomène d'homéostasie qui consiste à se nourrir des idées d'autres personnes pour ne pas s'atrophier et faire pousser à notre tour en nous des graines que l'on plantera chez les autres.
 
 Et le fait que le jeu mélange plusieurs arts rend le propos universel, et le fait que l'Immortelle nous fixe à la fin du jeu le rend personnel: tous les arts, et tout le monde est concerné. Chaque personne qui est devant son écran est à la fois réceptrice et émettrice d'idées. Pas besoin de convoquer des productions au coût faramineux, ou d'être une artiste désignée par les mondes de l'art, chacun et chacune est capable de semer et de récolter, il faut que nous nous saisissions collectivement de ça. Des vampires non pas dans la cruauté de la morsure, mais dans la soif de découvrir et de partager, un texte, un petit jeu fait avec trois bouts de ficelle, un dessin, un vêtement cousu main, une chanson, une photo.
 

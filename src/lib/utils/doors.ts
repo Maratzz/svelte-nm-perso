@@ -1,9 +1,9 @@
 import type { Component } from 'svelte'
 
 export interface Door {
-  slug: string  // becomes the link /secrets/{slug}
-  title: string // shown on the door page
-  component: Component // the mdsvex-compiled markdown
+  slug: string
+  title: string
+  component: Component
 }
 
 const files = import.meta.glob('../doors/day-*.md', {
@@ -19,8 +19,10 @@ const META: { slug: string; title: string }[] = [
   { slug: 'scratchy-making-of-2', title: 'Scratchest'},
   { slug: '1000xresist', title: '1000xResist' },
   { slug: 'immortality', title: 'Immortality' },
-  { slug: 'botw', title: 'Breath of the Wild'},
-  { slug: '100-mots-jeux', title: 'Quelques jeux en 100 mots'}
+  { slug: 'botw', title: 'Breath of the Wild' },
+  { slug: '100-mots-jeux', title: 'Quelques jeux en 100 mots' },
+  { slug: 'hellblade-brouillon', title: 'Hellblade' },
+  { slug: 'scratchy-making-of-3', title: 'Scratchest' }
   // ...25 entries
 ]
 

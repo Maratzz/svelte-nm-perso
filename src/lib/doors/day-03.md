@@ -1,10 +1,10 @@
 ## Super Hexagon
 
-*chaque année le 6 juin je rejoue à Super Hexagon*  
+*chaque année le 6 juin je rejoue à Super Hexagon*
 
-j'essaie de faire une minute sur SH6, le dernier niveau du jeu  
-je le fais le 6 juin, parce que ça fait la date du 06/06  
-avec d'autres personnes on appelle ça pour rigoler *la visite médicale chez le docteur Cavanagh*  
+j'essaie de faire une minute sur SH6, le dernier niveau du jeu
+je le fais le 6 juin, parce que ça fait la date du 06/06
+avec d'autres personnes on appelle ça pour rigoler *la visite médicale chez le docteur Cavanagh*
 
 parce que Terry Cavanagh est un docteur, en tout cas c'est quelqu'un qui soigne, et qui soigne depuis plus d'une décennie maintenant. Quand je l'ai rencontré pour la première fois, ce devait être vers 2010, je parcourais les jeux flash sur une plateforme depuis disparue, et une image a attiré mon attention. C'était l'écran de démarrage de *Don't Look Back*, un jeu qu'on qualifiait d'*artsy* à l'époque. C'est-à-dire quelque chose que je n'avais jamais vu ou lu auparavant vis-à-vis d'aucun autre jeu.
 

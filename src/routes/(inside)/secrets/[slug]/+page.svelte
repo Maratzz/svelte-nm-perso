@@ -22,3 +22,10 @@
 
     <a href="/secrets/calendar">← Revenir au calendrier</a>
 </div>
+
+<style lang="scss">
+  .door-text :global(p) {
+    white-space: pre-wrap;
+    margin-top: 0;
+  }
+</style>

@@ -2,14 +2,14 @@
 
 *(recopié tel quel, il peut y avoir des répétitions, des reformulations, des phrases stoppées en plein milieu)*
 
-monde comme terrain de jeu, au service d’un héro  
-top-down design, exploration forcée  
-fantômes partout, existence nulle part  
-des mécaniques avant toute chose  
-motivation intrinsèque, l’arnaque totale  
-la peur d’aller de l’avant  
-destructuré n’est pas non-structuré  
-la vision d’un petit garçon  
+monde comme terrain de jeu, au service d’un héro
+top-down design, exploration forcée
+fantômes partout, existence nulle part
+des mécaniques avant toute chose
+motivation intrinsèque, l’arnaque totale
+la peur d’aller de l’avant
+destructuré n’est pas non-structuré
+la vision d’un petit garçon
 
 ---------------
 
@@ -21,18 +21,18 @@ La topologie ressentie de ce système est loin des courbes et des pyramides qui 
 
 Au niveau les plus élémentaires de *game design*, ce ruban se déroule comme suit :
 
-Les armes et les boucliers se cassent → il faut en chercher constamment.  
-Accumuler ces éléments contourne la restriction→ les places d’inventaires sont très limitées.  
-La limitation génère de la frustration→ il faut pouvoir l’agrandir, mais pas trop vite.  
-La ressource nécessaire pour ce faire est à la fois abondante – on parle donc de plusieurs centaines de Korogus – et disséminée partout pour motiver l’exploration.  
-Explorer trop rapidement pour se dépêcher d’accumuler cette ressource serait une façon évidente de contourner cette restriction → la barre d’endurance et les cœurs sont réduits au minimum.  
-La limitation mécanique de l’exploration génère de la frustration → il faut pouvoir l’augmenter, mais pas trop vite.  
+Les armes et les boucliers se cassent → il faut en chercher constamment.
+Accumuler ces éléments contourne la restriction→ les places d’inventaires sont très limitées.
+La limitation génère de la frustration→ il faut pouvoir l’agrandir, mais pas trop vite.
+La ressource nécessaire pour ce faire est à la fois abondante – on parle donc de plusieurs centaines de Korogus – et disséminée partout pour motiver l’exploration.
+Explorer trop rapidement pour se dépêcher d’accumuler cette ressource serait une façon évidente de contourner cette restriction → la barre d’endurance et les cœurs sont réduits au minimum.
+La limitation mécanique de l’exploration génère de la frustration → il faut pouvoir l’augmenter, mais pas trop vite.
 La ressource nécessaire pour ce faire et à la fois abondante – on parle donc de plus d’une centaine de temples – et disséminée partout pour motiver l’exploration.
 
 Cette boucle s’auto-alimente à la perfection. L’exploration récompense avec plus d’équipements et plus de ressources pour explorer plus encore, et trouver de meilleurs équipements et des ressources supplémentaires, jusqu’à l’épuisement complet du territoire, ou de la patience de la joueuse.
 
-C’est parfait, si la perfection consiste à tendre vers un système le plus intriqué possible.  
-C’est aussi parfaitement *désastreux et misérable* dès qu’on comprend que le jeu n’ira *jamais* plus loin que cette boucle.  
+C’est parfait, si la perfection consiste à tendre vers un système le plus intriqué possible.
+C’est aussi parfaitement *désastreux et misérable* dès qu’on comprend que le jeu n’ira *jamais* plus loin que cette boucle.
 Pire, il n’est que cette boucle, et rien d’autre.
 
 La meilleure façon de se rendre compte de cela est de constater que cette itération d’Hyrule, avant d’être un monde, avant d’être une histoire, est d’abord tout une interface qui n’existe que pour Link, et personne d’autre.
@@ -65,19 +65,19 @@ Chaque élément généré est utile, voire utilitariste. Chaque mécanique en a
 4,2 % des positions managériales sont occupées par des femmes.
 
 Je rejoins Tevis Thompson dans son analyse de Zelda, la princesse, la femme, la prisonnière d’une narration qui ne sait que revenir en terrain brûlé.
-https://tevisthompson.com/on-breath-of-the-wild/	
+https://tevisthompson.com/on-breath-of-the-wild/
 
 ------------------
 
-Bacon, contre la téléologie  
-Ce qui importe n'est pas ce qui a été fait. Il faut voir ce qui reste à faire  
-*Novum Organum*, 1620
+Bacon, contre la téléologie
+Ce qui importe n'est pas ce qui a été fait.
+Il faut voir ce qui reste à faire, *Novum Organum*, 1620
 
 On ne peut expliquer la topographie et la géographie du monde de *Breath of the Wild* sans passer par une lecture téléologique des éléments qui le composent
 
-J’abhorre la vision du monde et de l’exploration que présente *Breath of the Wild*.  
-C’est une vision de conquête absolue, centralisée sur une progression inarrêtable et insatiable.  
-C’est la proéminence d’un héros qui est au-dessus du monde et demande de celui-ci qu’il soit divertissant, partout, tout le temps.  
+J’abhorre la vision du monde et de l’exploration que présente *Breath of the Wild*.
+C’est une vision de conquête absolue, centralisée sur une progression inarrêtable et insatiable.
+C’est la proéminence d’un héros qui est au-dessus du monde et demande de celui-ci qu’il soit divertissant, partout, tout le temps.
 C’est, finalement, la vision d’un enfant-roi à qui tout est permis.
 
 Exiger du monde qu’il soit un terrain de jeu a des conséquences sur la vision qu’on en a, et les comportements qu’on adopte à son égard. Le monde de *Breath of the Wild*, gigantesque bac à sable avec Link en enfant-roi au milieu,
@@ -90,9 +90,8 @@ C’est que le monde de *Breath of the Wild* est avant tout un bac à sable, une
 
 ------------
 
-
-On croit traverser Hyrule en réfugiée, en victime d’une catastrophe, en survivante d’une calamité.  
-Il n’en est rien.  
+On croit traverser Hyrule en réfugiée, en victime d’une catastrophe, en survivante d’une calamité.
+Il n’en est rien.
 On marche sur ce monde en conquérante, en héros, en colon.
 
 Qu’on pense seulement à *Witcher 3*, et aux invectives que nous lancent régulièrement la population locale à notre passage. Tout le monde n’est pas acquis à notre cause, et ça se voit, ça s’entend, ça défouraille dans les rues parfois. Incarner Geralt signifie incarner un guerrier, un amant, un ami, un partenaire de jeu, un rival, un ennemi, un paria, un monstre, selon à qui on s’adresse.
@@ -125,10 +124,10 @@ Pour finir il y a un rappel à l’individualité. Plutôt que de continuer à p
 
 Transposée à Hyrule, après un siècle du Mal régnant sans opposition, la démarche romantique crève les yeux. Déconstruit comme jamais, ce *Zelda* s’éloigne des canons du genre et célèbre la subjectivité avant tout. Pas deux personnes n’auront la même expérience du jeu tant il se rapproche plus du buffet que du menu savamment orchestré. Non content de choisir sa difficulté, on peut également choisir de découvrir tout ou une partie de l’histoire principale, ou rien du tout. De même pour les souvenirs disséminés, les différentes régions, ou les quêtes secondaires. L’auteur, semble dire Nintendo, est absent ou plutôt – l’auteur, c’est-à-dire nous, est plus que jamais présent et sollicité. L’éditeur, lui, est absent.
 
-C’est une illusion, bien sûr.  
+C’est une illusion, bien sûr.
 
 En-dessous des beaux vernis et des états d’âme couchées sur le papier, il y a avant tout la réaffirmation de l’Occident comme centre du monde, de l’individu au centre de la pensée occidentale, et des sentiments intenses au centre de l’individu.
 
-Ce rapport au temps, à l’espace et à la singularité de l’intime  
+Ce rapport au temps, à l’espace et à la singularité de l’intime
 
 Une question demeure, cependant. Si le retour à la nature est vu comme positif, pourquoi l’apparition de la Calamité Ganon est considéré  
