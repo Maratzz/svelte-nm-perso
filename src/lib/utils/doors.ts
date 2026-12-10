@@ -22,7 +22,7 @@ const META: { slug: string; title: string }[] = [
   { slug: 'botw', title: 'Breath of the Wild' },
   { slug: '100-mots-jeux', title: 'Quelques jeux en 100 mots' },
   { slug: 'hellblade-brouillon', title: 'Hellblade' },
-  { slug: 'scratchy-making-of-3', title: 'Scratchest' },
+  { slug: 'scratchy-making-of-3', title: 'Scratchestest' },
   { slug: 'shadow-of-the-colossus', title: "L'ombre des colosses" }
   // ...25 entries
 ]
