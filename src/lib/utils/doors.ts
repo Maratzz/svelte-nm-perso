@@ -23,7 +23,8 @@ const META: { slug: string; title: string }[] = [
   { slug: '100-mots-jeux', title: 'Quelques jeux en 100 mots' },
   { slug: 'hellblade-brouillon', title: 'Hellblade' },
   { slug: 'scratchy-making-of-3', title: 'Scratchestest' },
-  { slug: 'shadow-of-the-colossus', title: "L'ombre des colosses" }
+  { slug: 'shadow-of-the-colossus', title: "L'ombre des colosses" },
+  { slug: 'critters-for-sale', title: 'Critters for Sale' }
   // ...25 entries
 ]
 
