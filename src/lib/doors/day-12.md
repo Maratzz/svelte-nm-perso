@@ -5,15 +5,21 @@
 il vient user des genres et des conventions établies qui sont plus tendres et altèrent leurs états de surface pour produire plus de rugosité
 
 *direction artistique*: 1-bit pixel art et FMV avec beaucoup de bruit et de grain dans l'image, effets stroboscopiques, utilisation d'images négatives ou en niveaux de noir et gris, scan de photos pré-existantes
+
 *visual novel:* histoire fragmentée et sybilline, chronologie narrative qui n'est pas respectée et mélangeant plusieurs lignes de temps
+
 *horreur* qui n'est ni lovecraftienne, ni body horror ni jump scare
+
 *puzzles* plus proches de l'escape game que des puzzles de jeux
 
 **un mix-media hétéroclite**
 
 *architecture postmoderne*: historiquement datée, géographiquement située
+
 *cinéma de genre*: Lynch, Tarantino, Cronenberg, films de gangsters, films noir et néo-noir, films hong-kongais
+
 *littérature de l'imaginaire exacerbé*: Bret Easton Ellis, Ionesco, Beckett, Murakami
+
 *musique éclectique*: house, vaporwave, ambient, post-punk, hip-hop, industrial
 
 **l'évidence de la surprise**
@@ -24,4 +30,6 @@ Ce pari marche. *Critters for Sale* est tout le temps surprenant dans son univer
 
 **à la frontière du réel**
 
-A l'instar d'*Immortality*, le jeu de Sonoshee navigue adroitement entre les différentes strates de réalité pour brouiller les pistes. S'inspirant des schémas de pensées complotistes et religieux, il offre une introspection ludique dans une mythologie qui oscille entre rêve fiévreux, plan astral et organisation secrète au service de l'Histoire. Mais le véritable tour de force est dans la capacité du jeu à rester à flot et s'inscrire dans plusieurs courants artistiques majeurs tout en explorant sa propre voie. Il y a du postmodernisme, on l'a dit, mais aussi du surréalisme
+A l'instar d'*Immortality*, le jeu de Sonoshee navigue adroitement entre les différentes strates de réalité pour brouiller les pistes. S'inspirant des schémas de pensées complotistes et religieux, il offre une introspection ludique dans une mythologie qui oscille entre rêve fiévreux, plan astral et organisation secrète au service de l'Histoire. Mais le véritable tour de force est dans la capacité du jeu à rester à flot et s'inscrire dans plusieurs courants artistiques majeurs tout en explorant sa propre voie. Il y a du postmodernisme, on l'a dit, mais aussi du surréalisme, du symbolisme, de l'art bouddhique et islamique. Ça ne rend pas le jeu plus réaliste pour autant, mais ça le rend réel, historiquement situé, et en conversation avec d'autres oeuvres.
+
+Derrière *Critters for Sale*, on peut aussi deviner l'émergence de titres comme *World of Horror*, rattaché à l'imaginaire de Junji Ito, ou bien encore *Who's Lila?* qui explore l'étrange altérité qui se cache derrière chaque intéraction sociale.

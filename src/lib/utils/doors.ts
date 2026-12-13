@@ -24,7 +24,8 @@ const META: { slug: string; title: string }[] = [
   { slug: 'hellblade-brouillon', title: 'Hellblade' },
   { slug: 'scratchy-making-of-3', title: 'Scratchestest' },
   { slug: 'shadow-of-the-colossus', title: "L'ombre des colosses" },
-  { slug: 'critters-for-sale', title: 'Critters for Sale' }
+  { slug: 'critters-for-sale', title: 'Critters for Sale' },
+  { slug: '100-mots-jeux-supplementaires', title: "D'autres jeux en 100 mots" }
   // ...25 entries
 ]
 
