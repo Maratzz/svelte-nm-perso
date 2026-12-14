@@ -23,9 +23,10 @@ const META: { slug: string; title: string }[] = [
   { slug: '100-mots-jeux', title: 'Quelques jeux en 100 mots' },
   { slug: 'hellblade-brouillon', title: 'Hellblade' },
   { slug: 'scratchy-making-of-3', title: 'Scratchestest' },
-  { slug: 'shadow-of-the-colossus', title: "L'ombre des colosses" },
+  { slug: 'sotc-regards-croises-1', title: "L'ombre des colosses #1" },
   { slug: 'critters-for-sale', title: 'Critters for Sale' },
-  { slug: '100-mots-jeux-supplementaires', title: "D'autres jeux en 100 mots" }
+  { slug: '100-mots-jeux-supplementaires', title: "D'autres jeux en 100 mots" },
+  { slug: 'sotc-regards-croises-2', title: "L'ombre colosses #2" }
   // ...25 entries
 ]
 
