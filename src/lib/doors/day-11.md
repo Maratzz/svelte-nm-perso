@@ -38,4 +38,12 @@ La filiation entre *Spec Ops* et *SotC* est peut-être trop fine ou trop éloign
 
 ///
 
+Là où *SotC* nous laisse arriver à ces réflexions par nous-mêmes via la répétition mécanique de la mise à mort des colosses, *Spec Ops* tombe dans le piège de la narration non-fiable, un artifice qui permet aux designers de diriger arbitrairement la réflexion et les réactions plutôt que de les laisser se ramifier organiquement. C'est finalement une question de confiance: confiance dans ce qu'on donne à jouer, dans ce qu'on donne à voir, dans ce qu'on présente.
+
+Le piège de *Spec Ops* est un piège commun à beaucoup de jeux qui choisissent la mise en scène et la narration plutôt que le jeu. Comme je l'ai écrit précédemment à propos du jeu, je n'avais pas envie de tirer, et ce dès la première scène. Mais ce n'était pas ce que le jeu cherchait à faire. Ce n'était pas une question ou une décision à prendre, comme ça pouvait l'être dans *SotC*. Dans celui-ci, le premier colosse ne nous attaque pas, jamais. C'est nous qui décidons de l'attaquer, et ça change fondamentalement tout de la première approche du conflit moral érigé devant nous. Si on ne tire pas dans *Spec Ops*, les ennemis tireront et nous tueront, sans aucune alternative de jeu ou de stratégie. Tirer est moins un choix qu'un artifice des développeurs pour démarrer l'histoire du personnage, tandis que gravir le colosse et lui asséner le premier coup est un acte effectué en pleine conscience. Les pas de Wander sont nos inputs, le contrat qui est rompu est le nôtre. Quand les yeux du colosses virent au rouge, c'est une réponse de sa part, et aussi une interrogation. Pourquoi avons-nous frappé ? Certainement pas en représailles. Quelque chose de plus insidieux se joue ici. Quelque chose au coeur de la répétition des colosses, de l'habitude de jeu, de la quête héroïque.
+
+Je n'ai jamais vu la fameuse scène de *Spec Ops*, celle avec le phosphore blanc, qui est apparemment le point d'orgue du jeu, parce que j'ai arrêté de jouer bien avant, à peine une heure ou deux après le début. Pourquoi la verrais-je ? Que m'apporterait-elle de plus qui effacerait l'humiliation consentie les heures précédentes ? Quelle leçon pourrais-je tirer d'une extériorité narrative aussi hermétique ? Je n'ai pas écrit cette histoire, je l'ai à peine vécue,je n'en suis nullement responsable. *Spec Ops* est un mauvais conte, une piètre fable qui nous fustige d'avoir continué à l'écouter alors qu'un adulte tient le livre et tourne les pages à notre place pour nous lire la morale.
+
+///
+
 (la suite plus tard)
