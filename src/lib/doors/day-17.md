@@ -30,3 +30,11 @@ Hellblade 1 et 2
 ~~Astro Bot~~  
 Lorelei and the Laser Eyes  
 Immortality  
+
+## Thèmes à creuser
+
+le piège de la narration: exemple du cinéma  
+des nombres qui augmentent  
+arrêtez d'écrire  
+narration !== histoire, revenir à Genette  
+l'orientalisme interiorisé: le cas des jeux japonais calibrés pour l'occident  
