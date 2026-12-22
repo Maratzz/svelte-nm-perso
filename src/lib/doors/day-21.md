@@ -1,4 +1,13 @@
 ## Les jeux Zelda
 
-*Zelda I*
+*Zelda*
 
+Comme beaucoup de premiers titres dans une série, c'est celui qui ne concède pas, qui ne négocie rien, et qui marchande très peu. Son game design n'est pas à vendre ou à réduire au gré des supplications ou des retouches - qu'elles viennent d'en bas ou d'en haut - son monde est neuf, pristin, cruel et translucide dans ses intentions. C'est la terre, celle qu'il faut creuser pour découvrir ce qu'elle renferme: des trésors, des secrets, cachés en plein jour, pleine terre, plaine battue par les vents, nivelé par les pas. Comme ce manuel que les yeux ont lu et relu des dizaines de fois, à la recherche de ce qu'on aurait perdu ou ignoré, déjà l'imagination s'active et façonne une mythologie du manque et de l'aventure pour le combler. Des morceaux de force, qu'on assemble trois par trois, dans l'ordre qui nous arrange, ou celui qu'on parvient à faire dans l'adversité et l'entêtement. La liberté de Zelda I, on la déteste jusqu'à ce qu'on finisse par la regretter, dans les mondes des jeux suivants mis au pas, ordonnés, enchaînés. C'est un jeu de ce qui a été perdu, et de ce qu'il reste à trouver encore, dans cette mythologie naissante.
+
+*Zelda II*
+
+Il court, il saute, il s'approprie un monde habité en haut et creusé en bas; la légende laisse place à l'aventure, celle de Link qu'on nomme explicitement dans le titre. C'est une illusion cependant car on contrôle Mario plus que Link, avec cette vue de côté, ces pouvoirs qui rappellent ceux de l'autre égérie de Nintendo. La contrefaçon teinte le jeu d'un étrange sentiment de déjà vu. Les couloirs ressemblent à ceux des donjons de Bowser, les ennemis aussi, et il n'y a guère que les villes et villages traversés qui nous éloignent du royaume Champignon dépeuplée. Heureusement ici il y a des gens, éparpillés à la surface de cette copie, égrainant des conseils - en fait des indications de progression. D'un point à l'autre, déjà la partie se divise en recette à suivre, en donjons à enchaîner dans un ordre précis, avec des objets qui en amènent d'autres. La légende dort, l'aventure se vit au compte-goutte.
+
+*A Link to the Past*
+
+Avant d'être un jeu, c'est un aveu: *Zelda I* était trop dur. Link qui revient dans le passé, c'est comme pour effacer les traces, comme pour dire on recommence sur de meilleures bases, voilà *Zelda I*, mais cette fois-ci vous pouvez le finir. Attention, je n'ai rien contre les jeux faciles. Je n'ai rien non plus pour les jeux particulièrement durs. Seulement voilà *A Link to the Past*, en plus d'être une réitération, la première mais pas la dernière dans la série autophage, est un aveu d'échec, ce qui engendre en bout de course une oeuvre qui ne fait ni pas de côté ni table rase, mais un peu des deux à la fois. C'est un jeu qui n'est plus certain de si il doit contenir des secrets ou non, alors ceux-ci seront cachés derrière des murs marqués. Qu'est-ce que ça veut dire ? C'e

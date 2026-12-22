@@ -26,7 +26,7 @@ châteaux de Turquie
 
 /// hostile ?
 
-le discours sur l'anti-fun et l'hostilité du jeu. L'espace qui n'est pas créé pour nous, mais qui bénéficie d'une mise en scène, d'une progression, de moments fabriqués pour nous
+le discours sur l'anti-fun et l'hostilité du jeu. L'espace qui n'est pas créé pour nous, mais qui bénéficie d'une mise en scène, d'une progression, de moments fabriqués pour nous. Que notre avatar soit poursuivi ne signifie pas que le jeu ne veut pas de nous; que l'environnement soit anti-humain ne signifie pas qu'il est anti-joueuse
 
 
 
