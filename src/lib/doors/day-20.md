@@ -4,7 +4,7 @@
 
 *21 - Chains*
 
-Arrivé à ce stade de l'Inktober, les textes étaient devenus autre chose. Métamorphosés au fil des mots, devenant de plus en plus élaborés, sybillins et ludiques dans leur lecture, j'ai voulu pousser la chose en intégrant un mini-puzzle dedans. C'était la première incursion dans l'hybridation texte < > jeu vidéo, autour de laquelle je tournais de plus en plus, jusqu'à la fusion qui s'opèrera juste après dans *Scratchy*. *Chains* m'a fait d'abord fait penser à ce processus, cet enchaînement d'expériences qui m'ont amené au fur et à mesure vers cette conclusion, presque inévitable. Et en cherchant un jeu qui pouvait servir de base pour explorer ça *Noita* s'est vite imposé à moi. L'inévitabilité de nos actions et les conséquences qui en découlent, loin dans la ramification des choix accumulés au fil de la partie; le frisson devant les possibilités, et la mise en branle de notre être vers le prolongement d'une existence qu'on sait vouée à cesser un jour, au détour d'une dernière action, somme de toutes les autres. *Noita* est le jeu parfait pour ça. Ma compagne a indirectement fourni du matériel supplémentaire qui a servi pour le fond du texte et le méta-puzzle, elle qui vit sa vie intensément, du haut des branchages des choix et des actions.
+Arrivé à ce stade de l'Inktober, les textes étaient devenus autre chose. Métamorphosés au fil des mots, devenant de plus en plus élaborés, sybillins et ludiques dans leur lecture, j'ai voulu pousser la chose en intégrant un mini-puzzle dedans. C'était la première incursion dans l'hybridation texte-jeu vidéo, autour de laquelle je tournais de plus en plus, jusqu'à la fusion qui s'opèrera juste après dans *Scratchy*. *Chains* m'a fait d'abord fait penser à ce processus, cet enchaînement d'expériences qui m'ont amené au fur et à mesure vers cette conclusion, presque inévitable. Et en cherchant un jeu qui pouvait servir de base pour explorer ça *Noita* s'est vite imposé à moi. L'inévitabilité de nos actions et les conséquences qui en découlent, loin dans la ramification des choix accumulés au fil de la partie; le frisson devant les possibilités, et la mise en branle de notre être vers le prolongement d'une existence qu'on sait vouée à cesser un jour, au détour d'une dernière action, somme de toutes les autres. *Noita* est le jeu parfait pour ça. Ma compagne a indirectement fourni du matériel supplémentaire qui a servi pour le fond du texte et le méta-puzzle, elle qui vit sa vie intensément, du haut des branchages des choix et des actions.
 
 *22 - Scratchy*
 
@@ -28,7 +28,7 @@ Tour d'horizon du minimalisme, faire plus avec moins, retirer jusqu'à ne garder
 
 *27 - Beast*
 
-Eloge de *The Last Guardian*
+Eloge de *The Last Guardian* ?
 
 *28 - Sparkle*
 
