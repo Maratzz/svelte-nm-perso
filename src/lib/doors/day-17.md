@@ -5,6 +5,7 @@
 ~~Alundra~~  
 ~~Bientôt l'été~~
 ~~Superbrothers: Sword and Sworcery EP (en anglais)~~  
+knossu  
 Proteus  
 ~~Super Hexagon~~  
 ~~Slave of God~~  
