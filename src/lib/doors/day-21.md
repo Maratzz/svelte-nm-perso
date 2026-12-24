@@ -10,7 +10,7 @@ Il court, il saute, il s'approprie un monde habité en haut et creusé en bas; l
 
 *A Link to the Past*
 
-Avant d'être un jeu, c'est un aveu: *Zelda I* était trop dur. Link qui revient dans le passé, c'est comme pour effacer les traces, comme pour dire on recommence sur de meilleures bases, voilà *Zelda I*, mais cette fois-ci vous pouvez le finir. Attention, je n'ai rien contre les jeux faciles. Je n'ai rien non plus pour les jeux particulièrement durs. Seulement voilà *A Link to the Past*, en plus d'être une réitération, la première mais pas la dernière dans la série autophage, est un aveu d'échec, ce qui engendre en bout de course une oeuvre qui ne fait ni pas de côté ni table rase, mais un peu des deux à la fois. C'est un jeu qui n'est plus certain de si il doit contenir des secrets ou non, alors ceux-ci seront cachés derrière des murs marqués. Qu'est-ce que ça veut dire ? Un secret qu'on sait être un secret en est-il encore un ? Un monde qu'on sait être une copie d'un autre en est-il toujours un ? Et un deuxième encore, par-dessus l'autre. Lumière, ténèbres, manichéisme et binarité, pour une histoire qui se voulait floue et sujette à l'interprétation. La légende en marche, loin du récit oral passé de génération en génération.
+Avant d'être un jeu, c'est un aveu: *Zelda I* était trop dur. Link qui revient dans le passé, c'est comme pour effacer les traces, comme pour dire on recommence sur de meilleures bases, voilà *Zelda I*, mais cette fois-ci vous pouvez le finir. Attention, je n'ai rien contre les jeux faciles. Je n'ai rien non plus pour les jeux particulièrement durs. Seulement voilà *A Link to the Past*, en plus d'être une réitération, la première mais pas la dernière dans la série autophage, est un aveu d'échec, ce qui engendre en bout de course une oeuvre qui ne fait ni pas de côté ni table rase, mais un peu des deux à la fois. C'est un jeu qui n'est plus certain de si il doit contenir des secrets ou non, alors ceux-ci seront cachés derrière des murs marqués. Qu'est-ce que ça veut dire ? Un secret qu'on sait être un secret en est-il encore un ? Un monde qu'on sait être une copie d'un autre en est-il toujours un ? Et un deuxième encore, par-dessus l'autre. Lumière, ténèbres, manichéisme et binarité, pour une histoire qui se voulait floue et sujette à l'interprétation. La légende est en marche, loin du récit oral passé de génération en génération.
 
 *Link's Awakening*
 
@@ -22,4 +22,30 @@ Toujours dangereux d'invoquer le temps, qui trahit plus qu'il ne cajole. J'ai pu
 
 *Majora's Mask*
 
-Une subversion qui prend de court à ce stade dans la franchise. On espérait un sursaut, on aura un cauchemar, à croire que Nintendo était possédé par le spectre du futur. Cette itération renverse le monde sans le singer, contrairement au monde des ténèbres de *Link to the Past*. Ici on ne revient pas dans le temps, on le fuit et on le craint. Toujours trop court pour empêcher un drame, et toujours trop long pour 
+Une subversion qui prend de court à ce stade dans la franchise. On espérait un sursaut, on aura un cauchemar, à croire que Nintendo était possédé par le spectre du futur. Cette itération renverse le monde sans le singer, contrairement au monde des ténèbres de *Link to the Past*. Ici on ne revient pas dans le temps, on le fuit et on le craint. Toujours trop court pour empêcher un drame, et toujours trop long pour pleinement faire le tour d'un monde et des gens qui l'habitent. Alors faute de les comprendre on les imite, on les singe, on s'imagine être comme eux, à coups de masques et de costumes. *Zelda* a toujours été un jeu de boucles, celles des donjons, celles au sein des donjons où on cherche des clés pour ouvrir des portes, celles des itérations de personnages, d'objets, de lieux et de mélodies au fil des titres; *Majora's Mask* est le plus sincère à ce propos, et le plus incisif sur la nature cyclique des mythes, et de celui-ci en particulier.
+
+*Oracle of Seasons* / *Oracle of Ages*
+
+Trop peu de souvenirs pour en dire quoi que ce soit.
+
+*Four Swords* / *Four Swords Adventures*
+
+Jamais joué
+
+*Wind Waker*
+
+Non pas Link le héros, mais Link le grand frère; non pas Hyrule la terre sacrée, mais l'océan la mer nacrée; non pas Zelda la princesse, mais Tetra la pirate. Court-circuitant toutes les boucles habituelles, jusqu'à noyer son propre mythe et détruire ses propres donjons - au moins un - *Wind Waker* semble investi d'une mission révolutionnaire, autant que peut l'être le jeu d'une franchise de cette envergure. Les enfants refusent le passé, les vieillards abandonnent le futur et au présent on parcourt un monde vivant, en mutation, où chaque personnage a sa routine, où chaque île a sa propre histoire. Non pas l'Histoire celle du Héros et de la Princesse, mais des histoires celles des prisonnières de Ganon, des enchères nocturnes et des photos prises à la dérobée. Si la série est tel une falaise immuable, *Wind Waker* est le rivage qui la grignote, lentement mais sûrement, pour rendre l'éternel friable, du sable chaud où tracer nos pas.
+
+*The Minish Cap*
+
+Après le temps, l'espace, les saisons et les âges, il ne fallait plus que les volumes à manipuler pour produire un nouveau *Zelda* qui ne donne pas l'impression de toujours faire la même chose. On frôle la duplication de mondes de *Link to the Past*, mais ici le monde des Minish est plus vivant et intrigant que celui des ténèbres, ce qui sauve *Minish Cap* du sceau de la caricature. Les habitants coexistent sur le même écran, on passe d'une échelle à l'autre et on redécouvre les environnements sous un nouveau jour, tant ludiquement que géographiquement. C'est cette superposition des niveaux du petit vers le grand et inversement qui agrémente les boucles habituelles d'un relief bienvenu.
+
+*Twilight Princess*
+
+Que peut valoir le souvenir d'un souvenir ? Cela dépend de votre mémoire, ou de votre familiarité avec le mythe maintes fois répétés. Pour moi qui ai parcouru tant de boucles et ouvert tant de portes et parcouru tant de plaines au fil des années, celles de *Twilight Princess* tiennent de l'auto-plagiat. Ces Gorons, cette plaine d'Hyrule, cette place de la ville, ces âmes à collecter: des souvenirs d'*Ocarina of Time* pour les consoles modernes. Reste alors Midna, un personnage à contre-courant des boussoles qui nous hantent d'habitude, et qui n'est pas sans rappeler Tetra et son franc-parler; de *Wind Waker* on aurait pu copier la vie interne du monde aussi, quitte à en reproduire les schémas. Celui de *Twilight Princess* est morne, copie de copie, ce qui se voit de par le filtre jaune et les particules noires et les effets de bloom qui fourmillent dans certains environnements, ce qui n'est pas seulement le résultat d'une direction artistique sombre et mature ou une mode des années 2000. C'est aussi, je pense, l'expression d'une nouvelle boucle usée, un peu à l'image de ces pellicules qui ont fait leur temps et qui présentent des artefacts d'usure.
+
+*Phantom Hourglass* / *Spirit Tracks*
+
+Trop peu de souvenirs du premier et jamais joué au second pour en dire quoi que ce soit.
+
+*Skyward Sword*
