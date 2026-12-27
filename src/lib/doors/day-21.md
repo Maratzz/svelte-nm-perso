@@ -49,3 +49,25 @@ Que peut valoir le souvenir d'un souvenir ? Cela dépend de votre mémoire, ou d
 Trop peu de souvenirs du premier et jamais joué au second pour en dire quoi que ce soit.
 
 *Skyward Sword*
+
+Malgré l'espace du ciel qui ajoute une autre strate en plus de la terre, c'est le Zelda avec le plus petit monde de la série. On le dit abandonné, il est en fait négligé, ce qui n'est pas la même chose; Zelda I était abandonné, ses habitants réfugiés dans des grottes. Mais dans Skyward Sword, c'est l'environnement lui-même qui s'est rétracté de tout, jusqu'à devenir de simples cartes de donjons déconnectés. On tombe en parachute dedans, déployé comme des militaires ou des avatars de Fortnite. Drop in, drop out. Autrement dit, un braquage. Le rapport au monde dans *Skyward Sword* est celui d'un pilleur de terres et de franchise. En surface comme dans le ciel, jamais un monde n'aura été aussi répétitif et restreint. Jamais *Zelda* n'aura été aussi formulaïque, standardisé, presque caricatural. Et puis il y a Fay, dernière incarnation de l'esprit Nintendo, la plus volubile, la moins supportable de toutes les boussoles GPS implémantées dans la série.
+
+*A Link Between Worlds*
+
+La seule bonne idée du jeu - redéfinir les donjons comme des tests d'exécution et non plus comme des réservoirs d'objets pour la progression - est pervertie par le système de location des dits objets. En pratique, cela donne un jeu où on passe son temps à se soucier non plus d'évoluer dans ce monde mais de comment on peut lui échapper et le gamifier, et comment on pourrait gagner plus d'argent pour acquérir les objets de manière définitive, avec la pensée permanente du reset et du *save-scumming* (revenir à une sauvegarde antérieure pour défaire toutes nos actions effectuées après celle-ci) en solution de dernier recours. Il en ressort un monde vu sous les aspects d'optimisation, de précipitation, de collecte et d'anxiété, c'est-à-dire à peine un monde et plus une interface de décisions toutes plus motivées par l'efficacité et la peur de perdre son temps qu'autre chose.
+
+*Tri-Force Heroes*
+
+Jamais joué
+
+*Breath of the Wild*
+
+Voir le jour 7 du calendrier.
+
+*Tears of the Kingdom*
+
+Jamais joué
+
+*Echoes of Wisdom*
+
+Jamais joué
