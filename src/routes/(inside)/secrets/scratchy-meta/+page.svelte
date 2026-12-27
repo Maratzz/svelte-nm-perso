@@ -1,15 +1,21 @@
+<script>
+  import isaac from "$lib/assets/inside-pages/isaac.webp"
+  import subnautica from "$lib/assets/inside-pages/subnautica.webp"
+  import superbrothers from "$lib/assets/inside-pages/superbrothers.jpg"
+</script>
+
 <div>
   <h2>...down into the unknown depths below</h2>
 
-  <img src="https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/3/38/TitleSequence16.png/revision/latest?cb=20210825045037" alt="Isaac">
+  <img src={isaac} alt="Isaac">
 
   <h2>Detecting multiple leviathan class lifeforms in the region. Are you certain whatever you're doing is worth it?</h2>
 
-  <img src="https://static.wikia.nocookie.net/subnautica/images/8/8e/Dunes_Biome.png/revision/latest?cb=20180124190658" alt="Subnautica">
+  <img src={subnautica} alt="Subnautica">
 
   <h2>It has been said that something lurks within the White Stag of Scythia, wherever/whenever/whatever that might be.</h2>
 
-  <img src="https://images.steamusercontent.com/ugc/613915841090181255/2145CADA141BBAEA596C7224B1F8DAACA87FA135/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" alt="Superbrothers: Sword & Sworcery EP">
+  <img src={superbrothers} alt="Superbrothers: Sword & Sworcery EP">
 
   <h2>How strange...a universe in which anything can happen, and everything will happen.</h2>
 
