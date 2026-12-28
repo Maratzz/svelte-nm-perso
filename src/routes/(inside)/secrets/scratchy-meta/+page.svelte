@@ -2,6 +2,7 @@
   import isaac from "$lib/assets/inside-pages/isaac.webp"
   import subnautica from "$lib/assets/inside-pages/subnautica.webp"
   import superbrothers from "$lib/assets/inside-pages/superbrothers.jpg"
+  import critters from "$lib/assets/inside-pages/critters.png"
 </script>
 
 <div>
@@ -19,7 +20,7 @@
 
   <h2>How strange...a universe in which anything can happen, and everything will happen.</h2>
 
-  <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.3eriHG9I0uBVtPNOdK9MsQHaHa%3Fpid%3DApi&f=1&ipt=831f983841fbc133c662dff5f13ac7bb9ba05092d224e103bedcb83224bdd6a3&ipo=images" alt="Critters for Sale">
+  <img src={critters} alt="Critters for Sale">
 
   <p>
     J'ai rêvé d'images fixes, de textes mouvants et de mains fébriles<br>
