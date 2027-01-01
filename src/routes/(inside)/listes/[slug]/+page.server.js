@@ -39,10 +39,11 @@ export const actions = {
     const tierlistID = form.get("tierlist")
 
     const defaultTiers = [
-      { tier_list_id: tierlistID, order: "10", color: "#8FF0A4", name: "top" },
-      { tier_list_id: tierlistID, order: "20", color: "#F9F06B", name: "okay" },
-      { tier_list_id: tierlistID, order: "30", color: "#FFBE6F", name: "bof" },
-      { tier_list_id: tierlistID, order: "40", color: "#F66151", name: "non" }
+      { tier_list_id: tierlistID, order: "10", color: "#3978ff", name: "S" },
+      { tier_list_id: tierlistID, order: "20", color: "#4af92f", name: "A" },
+      { tier_list_id: tierlistID, order: "30", color: "#FFBE6F", name: "B" },
+      { tier_list_id: tierlistID, order: "40", color: "#ff6333", name: "C" },
+      { tier_list_id: tierlistID, order: "50", color: "#c80000", name: "D" }
     ]
 
     if ( !session ) {

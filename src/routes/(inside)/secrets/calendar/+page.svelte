@@ -16,7 +16,9 @@
     }
 
     const now = new Date()
-    currentDay = now.getMonth() === 11 ? now.getDate() : 0
+    //currentDay = now.getMonth() === 11 ? now.getDate() : 0
+    //calendar is finished so day is hardcoded so that it is permanently unlocked
+    currentDay = 25
 
     try {
         const saved = localStorage.getItem(`${UNLOCK_KEY}-opened`)
